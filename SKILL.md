@@ -2,7 +2,7 @@
 name: auth-identity-kit
 slug: auth-identity-kit
 displayName: Auth Identity Kit — Login/Registration Design & Reusable Source
-version: "1.0.0"
+version: "1.0.1"
 summary: A complete, battle-tested login/registration gate kit — three sign-in paths (password, email OTP, phone OTP), new-user profile completion, first-password setup, contact rebinding with pre-send occupancy checks, password recovery, and workbench guide orchestration — packaged as reusable source templates plus two full design documents (PRD and architecture). IMPORTANT PORTABILITY BOUNDARY — the design and implementation depend entirely on the WorkBuddy managed cloud platform identity capabilities and were deployed on Tencent Cloud EdgeOne; other platforms were never tested and migration will likely fail without rework. That is exactly why the reusable decision patterns are extracted — reuse the patterns, not a false promise of portability. Start from read_when; each trigger names the moment before the rake.
 license: PolyForm-Noncommercial-1.0
 tags:
@@ -15,25 +15,11 @@ tags:
   - react
   - typescript
 description: |
-  A reusable login-gate blueprint distilled from two weeks of real acceptance testing against a
-  managed cloud identity platform. It contains (1) complete de-identified source templates for the
-  auth pages, services, hooks, database functions and guards, and (2) full design documents — a
-  product PRD and a system architecture — that explain WHY the final design looks the way it does.
-
-  The recurring theme: the platform does not expose a capability you need (password-state detection,
-  identity linking, check-only code send, admin rebinding, custom scheduling). Each gap forced a
-  design compromise — convert a capability problem into a rule problem, build a least-privilege RPC,
-  or route through a server-side proxy. This kit records every compromise so you do not re-derive it.
-
-  PORTABILITY BOUNDARY (read this first): this gate was designed and implemented entirely against
-  the WorkBuddy managed cloud platform's identity capabilities, and deployed on Tencent Cloud
-  EdgeOne. No other platform was tested. Migrating to another auth provider or host will likely
-  break — the SDK calls, Origin allow-list, RPC/DDL and edge proxy are platform-specific. The
-  reusable value here is the DECISION PATTERNS (D1-D8), not a drop-in portable login service.
-
-  How to use: read the read_when triggers first; then open the matching decision entry; then copy
-  the relevant source template from src/ and adapt the placeholders. The references/ folder holds
-  the full PRD and architecture for deep dives.
+  A reusable login-gate blueprint from two weeks of real cloud acceptance testing: de-identified source
+  templates (auth pages, services, hooks, DB functions, guards) plus a PRD and architecture that explain the
+  design trade-offs. PORTABILITY: built entirely on WorkBuddy cloud identity + Tencent Cloud EdgeOne; other
+  platforms untested. The reusable value is the D1-D8 decision patterns, not a portable login service.
+  Use: read read_when, open the matching decision, then adapt the src/ template; full docs are in references/.
 read_when:
   - 'Building a login/registration flow with both password and verification-code paths'
   - 'You need to detect whether an account has a password — the auth SDK has no such method'
@@ -160,3 +146,4 @@ change that removes the feature.
   elsewhere, keep the post-send guard as a backstop.
 - This kit is a design and source reference, not a drop-in authentication service. You must still
   configure your own credentials, RLS, admin identities and legal pages.
+- **v1.0.1 (2026-11-29)**: documentation only - shortened the frontmatter `description` on both copies (CN 508 to 227 chars, EN 1482 to 525) so the SkillHub detail page reads cleanly; the full rationale stays in the body. No rule, script or source-template change.

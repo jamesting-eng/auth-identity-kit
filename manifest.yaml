@@ -1,5 +1,5 @@
 name: auth-identity-kit
-version: 1.0.0
+version: 1.0.1
 description: "A complete login/registration gate kit: password, email OTP and phone OTP paths, new-user profile completion, first-password setup, contact rebinding with pre-send occupancy checks, password recovery, and workbench guide orchestration, plus full PRD and architecture references. De-identified source templates and decision records distilled from real acceptance testing. Platform dependency boundary: designed and implemented entirely against the WorkBuddy managed cloud platform and deployed on Tencent Cloud EdgeOne; other platforms untested and migration will likely fail."
 category: dev-tools
 author: Auth Identity Kit Contributors

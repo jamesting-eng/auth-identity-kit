@@ -26,7 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 PKG_NAME = "auth-identity-kit"
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 DIST_SRC = ROOT / "dist" / PKG_NAME
 
 # Every published frontmatter field is checked against its OWN expected type.
@@ -285,7 +285,7 @@ VALID_FM = """---
 name: demo
 slug: demo
 displayName: Demo
-version: "1.0.0"
+version: "1.0.1"
 description: a demo frontmatter
 summary: a plain one-line summary
 license: PolyForm-Noncommercial-1.0
